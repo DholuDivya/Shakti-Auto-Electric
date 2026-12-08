@@ -6,10 +6,12 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 4.5rem;
+    overflow-x: hidden;
   }
 
   body {
     @apply bg-[#FAF9F6] text-neutral-900 font-sans antialiased;
+    overflow-x: hidden;
   }
 
   h1, h2, h3, h4, h5, h6 {
